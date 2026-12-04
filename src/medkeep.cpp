@@ -1,3 +1,5 @@
+// Coordinates the queue, linked list, IDs and persistence
+
 #include "medkeep.hpp"
 #include <algorithm>
 #include <cctype>

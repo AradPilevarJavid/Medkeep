@@ -1,3 +1,5 @@
+// CLI, input/output, menu, exception handling
+
 #include "application.hpp"
 #include "medkeep.hpp"
 
